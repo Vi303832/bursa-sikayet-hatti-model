@@ -1,0 +1,118 @@
+{
+  "toplam": 13,
+  "birim_ozeti": {
+    "su": {
+      "toplam": 3,
+      "dogru": 3,
+      "yanlis": 0,
+      "insana_birakilan": 0
+    },
+    "yol": {
+      "toplam": 3,
+      "dogru": 3,
+      "yanlis": 0,
+      "insana_birakilan": 0
+    },
+    "temizlik": {
+      "toplam": 3,
+      "dogru": 3,
+      "yanlis": 0,
+      "insana_birakilan": 0
+    },
+    "ulasim": {
+      "toplam": 2,
+      "dogru": 2,
+      "yanlis": 0,
+      "insana_birakilan": 0
+    },
+    "park": {
+      "toplam": 1,
+      "dogru": 1,
+      "yanlis": 0,
+      "insana_birakilan": 0
+    },
+    "insana_birak": {
+      "toplam": 1,
+      "dogru": 1,
+      "yanlis": 0,
+      "insana_birakilan": 1
+    }
+  },
+  "tur_ozeti": {
+    "normal": {
+      "toplam": 5,
+      "dogru": 5,
+      "yanlis": 0,
+      "insana_birakilan": 0
+    },
+    "kisa": {
+      "toplam": 4,
+      "dogru": 4,
+      "yanlis": 0,
+      "insana_birakilan": 0
+    },
+    "yazim_hatali": {
+      "toplam": 3,
+      "dogru": 3,
+      "yanlis": 0,
+      "insana_birakilan": 0
+    },
+    "belirsiz": {
+      "toplam": 1,
+      "dogru": 1,
+      "yanlis": 0,
+      "insana_birakilan": 1
+    }
+  },
+  "karisiklik_matrisi": {
+    "su": {
+      "su": 3,
+      "yol": 0,
+      "temizlik": 0,
+      "ulasim": 0,
+      "park": 0,
+      "insana_birak": 0
+    },
+    "yol": {
+      "su": 0,
+      "yol": 3,
+      "temizlik": 0,
+      "ulasim": 0,
+      "park": 0,
+      "insana_birak": 0
+    },
+    "temizlik": {
+      "su": 0,
+      "yol": 0,
+      "temizlik": 3,
+      "ulasim": 0,
+      "park": 0,
+      "insana_birak": 0
+    },
+    "ulasim": {
+      "su": 0,
+      "yol": 0,
+      "temizlik": 0,
+      "ulasim": 2,
+      "park": 0,
+      "insana_birak": 0
+    },
+    "park": {
+      "su": 0,
+      "yol": 0,
+      "temizlik": 0,
+      "ulasim": 0,
+      "park": 1,
+      "insana_birak": 0
+    },
+    "insana_birak": {
+      "su": 0,
+      "yol": 0,
+      "temizlik": 0,
+      "ulasim": 0,
+      "park": 0,
+      "insana_birak": 1
+    }
+  },
+  "hatalar": []
+}
