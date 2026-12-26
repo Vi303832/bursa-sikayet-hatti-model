@@ -1,0 +1,57 @@
+{
+  "su": [
+    "su",
+    "sular",
+    "susuz",
+    "kesinti",
+    "musluk",
+    "boru",
+    "patlak",
+    "kanalizasyon",
+    "sızıntı",
+    "basınç",
+    "kaçak"
+  ],
+  "yol": [
+    "yol",
+    "asfalt",
+    "çukur",
+    "kaldırım",
+    "bozuk",
+    "onarım",
+    "cadde",
+    "tümsek"
+  ],
+  "temizlik": [
+    "çöp",
+    "çöpler",
+    "konteyner",
+    "atık",
+    "pislik",
+    "temizlik",
+    "kokuyor",
+    "koku",
+    "toplanmıyor",
+    "toplanmıyo"
+  ],
+  "ulasim": [
+    "otobüs",
+    "metro",
+    "durak",
+    "sefer",
+    "ulaşım",
+    "tramvay",
+    "bursaray",
+    "şoför"
+  ],
+  "park": [
+    "park",
+    "bahçe",
+    "ağaç",
+    "çim",
+    "salıncak",
+    "oyun",
+    "bank",
+    "budama"
+  ]
+}
