@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "metin": "Mahallemizde sular kesildi, musluklardan su akmıyor",
+    "birim": "su",
+    "tur": "normal"
+  },
+  {
+    "id": 2,
+    "metin": "Su yok",
+    "birim": "su",
+    "tur": "kisa"
+  },
+  {
+    "id": 3,
+    "metin": "Boru patlağı var sular akıyo",
+    "birim": "su",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 4,
+    "metin": "Caddedeki asfalt çukurlarla dolu, kaldırım bozuk",
+    "birim": "yol",
+    "tur": "normal"
+  },
+  {
+    "id": 5,
+    "metin": "Yol çukur",
+    "birim": "yol",
+    "tur": "kisa"
+  },
+  {
+    "id": 6,
+    "metin": "Asfalt cok bozuk onarim lazim",
+    "birim": "yol",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 7,
+    "metin": "Çöpler toplanmıyor, konteyner çok kötü kokuyor",
+    "birim": "temizlik",
+    "tur": "normal"
+  },
+  {
+    "id": 8,
+    "metin": "Çöp kokusu",
+    "birim": "temizlik",
+    "tur": "kisa"
+  },
+  {
+    "id": 9,
+    "metin": "Çöpler toplanmıyo koku var",
+    "birim": "temizlik",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 10,
+    "metin": "Otobüs seferleri sürekli gecikiyor, durakta bekliyoruz",
+    "birim": "ulasim",
+    "tur": "normal"
+  },
+  {
+    "id": 11,
+    "metin": "Metro seferi",
+    "birim": "ulasim",
+    "tur": "kisa"
+  },
+  {
+    "id": 12,
+    "metin": "Parktaki salıncak kırık ve oyun alanı bakımsız",
+    "birim": "park",
+    "tur": "normal"
+  },
+  {
+    "id": 13,
+    "metin": "Bir sorun var ilgilenir misiniz",
+    "birim": "insana_birak",
+    "tur": "belirsiz"
+  }
+]
