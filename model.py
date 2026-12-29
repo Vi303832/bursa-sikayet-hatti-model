@@ -2,6 +2,7 @@ import json
 import re
 from collections import Counter
 from difflib import SequenceMatcher
+from functools import lru_cache
 from pathlib import Path
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
@@ -30,12 +31,29 @@ def benzerlik(a, b):
             return 0.75 + 0.2*oran
     return 0.0
 
+@lru_cache(maxsize=1)
+def _sozluk_yukle(dosya, mtime_ns, boyut):
+    with dosya.open(encoding="utf-8") as f:
+        ham = json.load(f)
+    if not isinstance(ham, dict):
+        raise ValueError("sozluk.json bir nesne olmalıdır.")
+    sozluk = {}
+    for b in BIRIMLER:
+        ifadeler = ham.get(b, [])
+        if not isinstance(ifadeler, list) or not all(isinstance(i, str) for i in ifadeler):
+            raise ValueError(f"{b} sözlüğü metinlerden oluşan bir liste olmalıdır.")
+        sozluk[b] = frozenset(k for ifade in ifadeler for k in temizle(ifade).split())
+    return sozluk
+
+def sozluk_yukle():
+    dosya = DATA_DIR / "sozluk.json"
+    bilgi = dosya.stat()
+    return _sozluk_yukle(dosya, bilgi.st_mtime_ns, bilgi.st_size)
+
 def siniflandir(metin):
     if not isinstance(metin, str):
         raise ValueError("metin bir yazı olmalıdır.")
-    with (DATA_DIR / "sozluk.json").open(encoding="utf-8") as f:
-        ham = json.load(f)
-    sozluk = {b: {k for ifade in ham.get(b, []) for k in temizle(ifade).split()} for b in BIRIMLER}
+    sozluk = sozluk_yukle()
     kelimeler = Counter(temizle(metin).split())
     adaylar = dict.fromkeys(BIRIMLER, 0)
     puanlar = dict.fromkeys(BIRIMLER, 0.0)
